@@ -1,0 +1,75 @@
+body
+{display: flex;
+justify-content: center;
+}
+
+
+
+
+.profile-image img{
+  height: 160px;
+  width: 160px;
+  border-radius: 100%;
+  margin-bottom: 40px;
+  border: rgba(243, 100, 248, 0.906) solid 6px;
+}
+
+.username H2{
+  font-family:'rubik';
+  font-family: fam;
+}
+.profile-container {
+  display: flex;
+  align-items: center;
+  border: rgb(145, 145, 145) solid 4px;
+  padding-bottom: 20px;
+  padding-top:20px ;
+  border-radius: 25px;
+  width: 400px;
+  gap: 10px;
+}
+.profile-page
+{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-container p {
+  text-align: center;
+  font-size: medium;
+  font-family: "Rubik", sans serif;
+}
+.btn {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border:rgb(145, 145, 145);
+}
+
+.btn button {
+  flex-wrap: nowrap;
+
+  gap: 10px;
+  margin-left: 10px;
+  height: 70px;
+  width: 100px;
+  box-shadow: rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+  border-radius: 10%;
+}
+.review img {
+  height: 20px;
+}
+.highlight {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  
+  gap: 30px;
+  margin-top:10px;
+  height: 60px;
+
+  align-items: center;
+}
+.highlight i{
+    background-color: blueviolet;
+    
+}
